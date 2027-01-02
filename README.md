@@ -66,10 +66,25 @@
             iterate for each ticket in data with loop
             check if the priority equals to the given priority, increment the counter
             once the loop is finished, print the total no of incidents for each priority by accessing the final counter values
+# output
+
+```text
+PS C:\Users\monik\OneDrive\Desktop\AI> python .\1_basic_CLI.py
+[{'incidentNumber': 'INC01', 'caller': 'Adriel', 'priority': 'p4', 'issue': 'vs code installation', 'created': '2027-01-01'}, {'incidentNumber': 'INC02', 'caller': 'Bob', 'priority': 'p3', 'issue': 'O365 license issue', 'created': '2027-01-02'}, {'incidentNumber': 'INC03', 'caller': 'Christopher', 'priority': 'p2', 'issue': '0365 services not working. outlook outage', 'created': '2027-01-02'}, {'incidentNumber': 'INC04', 'caller': 'Daniel', 'priority': 'p1', 'issue': 'Not able to login PC', 'created': '2027-01-02'}, {'incidentNumber': 'INC05', 'caller': 'George', 'priority': 'p4', 'issue': 'llm calls ratelimit error', 'created': '2027-01-02'}]
+<class 'list'>
+INC01
+The total number of incidents are 5
+The total number of incident of priority P1 are : 1
+The total number of incident of priority P2 are : 1
+The total number of incident of priority P3 are : 1
+The total number of incident of priority P4 are : 2
+PS C:\Users\monik\OneDrive\Desktop\AI> 
+```
 
 
 
        
+
 
             
 
