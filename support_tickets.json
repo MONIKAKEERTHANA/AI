@@ -1,8 +1,32 @@
-{
-    "incidentNumber" : "INC01",
+[
+    {"incidentNumber" : "INC01",
     "caller" : "Adriel",
     "priority" : "p4",
     "issue" : "vs code installation",
     "created" : "2027-01-01"
-
-}
+    },
+    {
+    "incidentNumber": "INC02",
+    "caller" : "Bob",
+    "priority" : "p3",
+    "issue" : "O365 license issue",
+    "created" : "2027-01-02"
+    },{
+    "incidentNumber": "INC03",
+    "caller" : "Christopher",
+    "priority" : "p2",
+    "issue" : "0365 services not working. outlook outage",
+    "created" : "2027-01-02"
+    },{
+    "incidentNumber": "INC04",
+    "caller" : "Daniel",
+    "priority" : "p1",
+    "issue" : "Not able to login PC",
+    "created" : "2027-01-02"
+    },{
+    "incidentNumber": "INC05",
+    "caller" : "George",
+    "priority" : "p4",
+    "issue" : "llm calls ratelimit error",
+    "created" : "2027-01-02"}
+]
