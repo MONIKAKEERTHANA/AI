@@ -1,5 +1,6 @@
 # Build a CLI that reads a JSON file of expenses or support tickets and prints summary counts. Add malformed-file and missing-file handling.
 
+# Understanding The Project:
 
 # what is CLI?
     # Command Line interface
@@ -33,23 +34,46 @@
     moved
     deleted
 
+# Breaking The Project into sub sections:
+
 # 1. creating a json file with data
     how to create a json file?
         .json extension
         create data - top level is mostly object containing supported data types
         create a single object
             support tickets - incident no, caller, priority, issue, createdon
+        creating a multiple objects - should i use object or an array? array of objects
+            array, in object (dict) keys should be unique.
 
 # 2. reading a json file
     loading json file
     any library needed - json
     reading the json file 
-    file reading modes - read, write, append, rb, wb - binary
+    
 
 # 3. printing summary of counts
     print the file data contents
-    access each key 
-    print summary
+        what is the output datatype?
+            input - file object 
+            output - list
+    access each key
+        printing single item in output list
+    print summary of counts - total no of tickets, total no of incident for each priority
+        how do i print total no of tickets?
+            length of json object gives total no of counts
+        how to count incidents based on priority?
+            create 4 counter for each priority and assign them to 0.
+            iterate for each ticket in data with loop
+            check if the priority equals to the given priority, increment the counter
+            once the loop is finished, print the total no of incidents for each priority by accessing the final counter values
+
+
+
+       
+
+            
+
+
     
 
 
